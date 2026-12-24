@@ -9,6 +9,7 @@ Sobran Bağları için hazırlanmış, baskı tekniği ve %20 KDV dahil adet kad
 - **Ham Bez Çanta:** 35×40 cm, 180 gr Rips kumaş (Tek Taraf / Çift Taraf baskı)
 - **Özellikler:** Her ürünün sağında anlık renk/baskı/adet kademesi fiyatlandırması, seçili teklif özeti, teklif metni kopyalama ve A4 PDF yazdırma desteği
 
-## Canlı Yayın
+## Canlı Yayınlar
 
-https://thesars31.github.io/sobran-baglari-teklif/
+- **Defter, Kalem & Ham Bez Çanta Teklif Kataloğu:** https://thesars31.github.io/sobran-baglari-teklif/
+- **Karton Çanta, Kalem, Çakmak & Bloknot Set Konfigüratörü:** https://thesars31.github.io/sobran-baglari-teklif/promosyon-seti/
