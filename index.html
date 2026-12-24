@@ -10,23 +10,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --desk: #eeeae2;
+      --desk: #e4e8ec;
       --paper: #ffffff;
-      --paper-tint: #f8f6f1;
-      --paper-active: #f1f5f2;
-      --ink: #191917;
-      --ink-secondary: #535049;
-      --ink-muted: #6c685f;
-      --rule: #e1dcd1;
-      --rule-strong: #c8c1b3;
-      --forest: #173427;
-      --forest-hover: #214836;
-      --forest-soft: #e8f0eb;
+      --paper-tint: #f4f6f8;
+      --paper-active: #edf3f0;
+      --ink: #14171a;
+      --ink-secondary: #475059;
+      --ink-muted: #5f6973;
+      --rule: #dbe0e5;
+      --rule-strong: #c1c8d0;
+      --forest: #153326;
+      --forest-hover: #1e4836;
+      --forest-soft: #e6f0eb;
       --forest-ink: #ffffff;
-      --leather: #8c5127;
-      --leather-soft: #f6ede6;
-      --shadow-folio: 0 22px 48px -28px rgba(25, 25, 23, 0.22), 0 2px 6px rgba(25, 25, 23, 0.05);
-      --shadow-float: 0 14px 32px -10px rgba(23, 52, 39, 0.34);
+      --leather: #1d467a;
+      --leather-soft: #eaf1fa;
+      --shadow-folio: 0 22px 48px -28px rgba(16, 24, 32, 0.24), 0 2px 6px rgba(16, 24, 32, 0.06);
+      --shadow-float: 0 14px 32px -10px rgba(21, 51, 38, 0.34);
       --radius-sm: 6px;
       --radius-md: 10px;
       --radius-lg: 14px;
@@ -863,7 +863,7 @@
       font-weight: 600;
       color: var(--leather);
       background: var(--leather-soft);
-      border: 1px solid #e2cbb8;
+      border: 1px solid #c6d8ef;
       padding: 7px 16px;
       border-radius: var(--radius-sm);
     }
@@ -1401,9 +1401,7 @@
         <span id="lightboxCaption" class="lightbox-caption"></span>
         <button type="button" class="btn-outline" id="lightboxCloseBtn" onclick="closeLightbox()">Kapat (Esc)</button>
       </div>
-      <div class="lightbox-body">
-        <img id="lightboxImg" src="" alt="" />
-      </div>
+      <div class="lightbox-body" id="lightboxBody"></div>
     </div>
   </div>
 
@@ -1758,15 +1756,22 @@
 
     function openLightbox(src, caption) {
       const box = document.getElementById('lightbox');
-      document.getElementById('lightboxImg').src = src;
-      document.getElementById('lightboxImg').alt = caption;
+      const body = document.getElementById('lightboxBody');
+      body.innerHTML = '';
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = caption;
+      body.appendChild(img);
       document.getElementById('lightboxCaption').textContent = caption;
       box.classList.add('open');
       document.getElementById('lightboxCloseBtn').focus();
     }
 
     function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('open');
+      const box = document.getElementById('lightbox');
+      box.classList.remove('open');
+      const body = document.getElementById('lightboxBody');
+      if (body) body.innerHTML = '';
     }
 
     document.addEventListener('keydown', (e) => {
