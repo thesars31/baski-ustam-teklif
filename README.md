@@ -1,19 +1,14 @@
-# Sobran Bağları — Kurumsal Promosyon Seti Teklif Sunumu
+# Sobran Bağları — Kurumsal Defter, Kalem ve Ham Bez Çanta Teklif Kataloğu
 
-Sobran Bağları kurumsal promosyon seti seçeneklerini, adet kademelerine göre birim ve toplam fiyatlarını interaktif olarak inceleyip teklif metni oluşturabilen statik web uygulaması.
+Sobran Bağları için hazırlanmış, baskı tekniği ve %20 KDV dahil adet kademeli kurumsal promosyon teklif kataloğu.
 
-## Özellikler
+## Kapsam
 
-- 6 hazır promosyon seti önizlemesi ve görsel büyütme (lightbox)
-- Ürün bazında adet kademesi (100–5.000) ve çakmak baskı yönü (tek/çift taraf) seçimi
-- KDV (%20) dahil/hariç hesaplama ve tek tıkla teklif metni kopyalama
-- Yazdırma / PDF çıktı desteği
+- **Defterler:** Atakule (15×21 · Taba/Siyah/Lacivert), Eymir (15×21 · Lacivert · Lazer), Bahçelievler (14,5×21 · Siyah), Kalecik (13×21 · Siyah), Hasköy (11×14 · Lacivert), Düz El Defteri (9×14 · Lacivert) ve Tarihli Ajanda bilgi satırı
+- **Kalemler:** Metal Jel Refil Siyah, Çevirmeli Rubber Gövde, Düzköy Jel Refil (Siyah/Lacivert), Gönen Siyah (Beyaz Klipsli)
+- **Ham Bez Çanta:** 35×40 cm, 180 gr Rips kumaş (Tek Taraf / Çift Taraf baskı)
+- **Özellikler:** Her ürünün sağında anlık renk/baskı/adet kademesi fiyatlandırması, seçili teklif özeti, teklif metni kopyalama ve A4 PDF yazdırma desteği
 
-## Yerel Önizleme
+## Canlı Yayın
 
-Tek dosya statik HTML olarak çalışır; `index.html` dosyasını tarayıcıda açmanız veya herhangi bir statik sunucu ile sunmanız yeterlidir.
-
-## Yayın
-
-Bu proje GitHub Pages üzerinden yayınlanmaktadır:
 https://thesars31.github.io/sobran-baglari-teklif/
