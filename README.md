@@ -13,5 +13,5 @@ Baskı Ustam için hazırlanmış, baskı tekniği ve %20 KDV dahil (özette KDV
 
 ## Canlı Yayınlar
 
-- **Baskı Ustam — Müşteriye Özel Promosyon Ürün Teklifi:** https://thesars31.github.io/sobran-baglari-teklif/
-- **Önceki Promosyon Seti Konfigüratörü:** https://thesars31.github.io/sobran-baglari-teklif/promosyon-seti/
+- **Baskı Ustam — Müşteriye Özel Promosyon Ürün Teklifi:** https://thesars31.github.io/baski-ustam-teklif/
+- **Önceki Promosyon Seti Konfigüratörü:** https://thesars31.github.io/baski-ustam-teklif/promosyon-seti/
