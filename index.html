@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sobran Bağları — Kurumsal Defter, Kalem ve Bez Çanta Teklif Kataloğu</title>
-  <meta name="description" content="Sobran Bağları için hazırlanmış baskı ve KDV dahil kurumsal defter, kalem ve ham bez çanta fiyat teklif kataloğu." />
+  <title>Baskı Ustam — Müşteriye Özel Promosyon Ürün Teklifi</title>
+  <meta name="description" content="Baskı Ustam müşteriye özel promosyon ürün teklif kataloğu — Defter, kalem, çakmak, bloknot, 30x60 saten takvim ve ham bez çanta fiyatları." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
@@ -970,6 +970,48 @@
       border-top: 2px solid var(--forest);
     }
 
+    .fixed-qty-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--forest);
+      color: var(--forest-ink);
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .summary-totals-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 260px;
+    }
+
+    .summary-subrow {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+    }
+
+    .summary-subrow strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .summary-grand-row {
+      display: flex;
+      flex-direction: column;
+      padding-top: 8px;
+      margin-top: 4px;
+      border-top: 1px solid var(--rule-strong);
+    }
+
     .grand-total-label {
       font-size: 0.78rem;
       font-weight: 700;
@@ -1275,18 +1317,18 @@
     <header class="masthead">
       <div class="masthead-top">
         <div>
-          <h1 class="brand-title">Sobran Bağları</h1>
+          <h1 class="brand-title">Baskı Ustam</h1>
           <p class="brand-subtitle">
-            Kurumsal Defter, Kalem ve Ham Bez Çanta Teklif Kataloğu — Ürün bazlı baskı tekniği, renk ve adet kademesi seçimiyle güncel KDV dahil fiyat sunumu.
+            Müşteriye Özel Promosyon Ürün Teklifi — Defter, kalem, çakmak, bloknot, 30×60 saten takvim ve ham bez çanta için baskı ve adet kademeli fiyat sunumu.
           </p>
         </div>
         <div class="doc-meta">
           <div class="doc-meta-row">
-            <span>Belge Ref: <strong>SB-2026-02</strong></span>
+            <span>Belge Ref: <strong>BU-2026-03</strong></span>
             <span>Para Birimi: <strong>TRY (₺)</strong></span>
           </div>
           <div class="doc-meta-row">
-            <span><strong>Baskı ve %20 KDV Dahil</strong> Net Fiyatlar</span>
+            <span><strong>Baskı ve %20 KDV Dahil</strong> Birim Fiyatlar</span>
           </div>
         </div>
       </div>
@@ -1295,7 +1337,10 @@
         <nav class="index-nav" aria-label="Kategori geçişi">
           <a href="#defterler" class="index-link">Defterler <span class="index-count">(6)</span></a>
           <a href="#kalemler" class="index-link">Kalemler <span class="index-count">(4)</span></a>
-          <a href="#canta" class="index-link">Ham Bez Çanta <span class="index-count">(1)</span></a>
+          <a href="#cakmaklar" class="index-link">Çakmaklar <span class="index-count">(7)</span></a>
+          <a href="#bloknotlar" class="index-link">Bloknotlar <span class="index-count">(2)</span></a>
+          <a href="#takvim" class="index-link">Takvim <span class="index-count">(1)</span></a>
+          <a href="#canta" class="index-link">Bez Çanta <span class="index-count">(1)</span></a>
           <a href="#teklif-ozeti" class="index-link">Teklif Özeti <span class="index-count" id="navSummaryCount">(0)</span></a>
         </nav>
 
@@ -1358,7 +1403,34 @@
       <div id="pensContainer"></div>
     </section>
 
-    <!-- Section 3: Canvas Bag -->
+    <!-- Section 3: Lighters -->
+    <section id="cakmaklar" class="catalog-section" aria-labelledby="heading-cakmaklar">
+      <div class="section-header">
+        <h2 id="heading-cakmaklar" class="section-title">Promosyon Çakmaklar</h2>
+        <p class="section-note">Tek taraf veya çift taraf logo baskılı · %20 KDV dahil net birim fiyatlar</p>
+      </div>
+      <div id="lightersContainer"></div>
+    </section>
+
+    <!-- Section 4: Notepads -->
+    <section id="bloknotlar" class="catalog-section" aria-labelledby="heading-bloknotlar">
+      <div class="section-header">
+        <h2 id="heading-bloknotlar" class="section-title">Bloknotlar</h2>
+        <p class="section-note">100 adetlik özel üretim · Baskı ve %20 KDV dahil net fiyatlar</p>
+      </div>
+      <div id="padsContainer"></div>
+    </section>
+
+    <!-- Section 5: Wall Calendar -->
+    <section id="takvim" class="catalog-section" aria-labelledby="heading-takvim">
+      <div class="section-header">
+        <h2 id="heading-takvim" class="section-title">30×60 Tek Kat Saten Takvim</h2>
+        <p class="section-note">Minimum 100 adet · 500 adet ve üzeri avantajlı kademe · Baskı ve %20 KDV dahil</p>
+      </div>
+      <div id="calendarContainer"></div>
+    </section>
+
+    <!-- Section 6: Canvas Bag -->
     <section id="canta" class="catalog-section" aria-labelledby="heading-canta">
       <div class="section-header">
         <h2 id="heading-canta" class="section-title">Ham Bez Çanta</h2>
@@ -1367,7 +1439,7 @@
       <div id="bagContainer"></div>
     </section>
 
-    <!-- Section 4: Selected Offer Summary -->
+    <!-- Section 7: Selected Offer Summary -->
     <section id="teklif-ozeti" class="summary-section" aria-labelledby="heading-ozet">
       <div class="summary-card">
         <div class="summary-head">
@@ -1380,8 +1452,8 @@
 
     <!-- Footer -->
     <footer class="doc-footer">
-      <span>Sobran Bağları · Kurumsal Promosyon Teklif Kataloğu</span>
-      <span>Tüm fiyatlara seçilen baskı uygulaması ve %20 KDV dahildir · Ücretsiz grafik yerleşim onayı</span>
+      <span>Baskı Ustam · Müşteriye Özel Promosyon Ürün Teklifi</span>
+      <span>Tüm ürün fiyatlarına seçilen baskı uygulaması ve %20 KDV dahildir · Genel özette KDV hariç kırılım gösterilir</span>
     </footer>
   </main>
 
@@ -1625,6 +1697,149 @@
           prices: { 100: 11.35, 250: 11.15, 500: 10.90, 1000: 10.50 }
         }
       ],
+      lighters: [
+        {
+          id: 'l_koko_kisa',
+          category: 'lighters',
+          name: 'Koko Kısa Manyetolu Çakmak',
+          subnote: 'KOKO Serisi Favori · Kompakt gövde',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Manyetolu (Elektronik)', 'KOKO Serisi (Stoklu)', 'Açık Gri / Siyah Başlık', 'Baskı Süresi: 4–6 İş Günü'],
+          images: [{ src: 'assets/cakmak-koko-kisa.jpg', alt: 'Koko Kısa Manyetolu Çakmak', caption: 'Kompakt kısa manyetolu KOKO modeli' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 18.40, 250: 13.90, 500: 12.40, 1000: 11.65 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 22.90, 250: 18.40, 500: 15.40, 1000: 13.90 } }
+          ]
+        },
+        {
+          id: 'l_koko_tasli',
+          category: 'lighters',
+          name: 'Koko Taşlı Siyah/Beyaz Çakmak',
+          subnote: 'KOKO Serisi Favori · Klasik taşlı mekanizma',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Klasik Taşlı', 'Siyah & Beyaz Gövde', 'KOKO Serisi (Stoklu)', 'Baskı Süresi: 4–6 İş Günü'],
+          images: [{ src: 'assets/cakmak-koko-tasli.jpg', alt: 'Koko Taşlı Siyah/Beyaz Çakmak', caption: 'Klasik taşlı siyah ve beyaz gövde seçenekleri' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 19.50, 250: 15.00, 500: 13.50, 1000: 12.75 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 24.00, 250: 19.50, 500: 16.50, 1000: 15.00 } }
+          ]
+        },
+        {
+          id: 'l_koko_uzun',
+          category: 'lighters',
+          name: 'Koko Uzun Manyetolu Çakmak',
+          subnote: 'KOKO Serisi Favori · Geniş düz baskı alanı',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Manyetolu (Uzun)', 'Geniş Düz Baskı Yüzeyi', 'KOKO Serisi (Stoklu)', 'Baskı Süresi: 4–6 İş Günü'],
+          images: [{ src: 'assets/cakmak-koko-uzun.jpg', alt: 'Koko Uzun Manyetolu Çakmak', caption: 'Geniş baskı yüzeyli uzun manyetolu KOKO modeli' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 19.80, 250: 15.30, 500: 13.80, 1000: 13.05 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 24.30, 250: 19.80, 500: 16.80, 1000: 15.30 } }
+          ]
+        },
+        {
+          id: 'l_moni',
+          category: 'lighters',
+          name: 'Moni Çakmak (Sınırlı Stok)',
+          subnote: 'Mat siyah gövde · Sipariş öncesi stok teyidi önerilir',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Mat Siyah Gövde', 'Sınırlı Stok', 'Tek veya Çift Taraf Baskı'],
+          images: [{ src: 'assets/cakmak-moni.jpg', alt: 'Moni Mat Siyah Çakmak', caption: 'Mat siyah ekonomik model' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 19.15, 250: 14.65, 500: 13.15, 1000: 12.40 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 23.65, 250: 19.15, 500: 16.15, 1000: 14.65 } }
+          ]
+        },
+        {
+          id: 'l_tel',
+          category: 'lighters',
+          name: 'Telefon Tutuculu Çakmak',
+          subnote: 'Çok fonksiyonlu masaüstü telefon standlı tasarım',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Telefon Standlı Gövde', 'Siyah & Beyaz Renk', 'Tek veya Çift Taraf Baskı'],
+          images: [{ src: 'assets/cakmak-tel.jpg', alt: 'Telefon Tutuculu Çakmak', caption: 'Akıllı telefon standı özellikli çakmak' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 19.50, 250: 15.00, 500: 13.50, 1000: 12.75 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 24.00, 250: 19.50, 500: 16.50, 1000: 15.00 } }
+          ]
+        },
+        {
+          id: 'l_bkjet',
+          category: 'lighters',
+          name: 'Bk Jet Rüzgar Çakmak',
+          subnote: 'Turbo jet alev · Açık alanda rüzgarda sönmeyen',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Turbo Jet / Rüzgar Mekanizma', 'Metal Üst Başlık', 'Tek veya Çift Taraf Baskı'],
+          images: [{ src: 'assets/cakmak-bkjet.jpg', alt: 'Bk Jet Rüzgar Çakmak', caption: 'Metal başlıklı turbo rüzgar çakmağı' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 21.75, 250: 17.25, 500: 15.75, 1000: 15.00 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 26.25, 250: 21.75, 500: 18.75, 1000: 17.25 } }
+          ]
+        },
+        {
+          id: 'l_cricket',
+          category: 'lighters',
+          name: 'Cricket Çakmak (Siyah/Beyaz)',
+          subnote: 'Orijinal Cricket marka · Üst segment güvenlik ve gaz ömrü',
+          listPrice: null,
+          decimals: 2,
+          specs: ['Orijinal Cricket', 'Siyah & Beyaz Renk', 'Tek veya Çift Taraf Baskı'],
+          images: [{ src: 'assets/cakmak-cricket.jpg', alt: 'Cricket Orijinal Çakmak', caption: 'Orijinal Cricket siyah/beyaz seri' }],
+          printModes: [
+            { id: 'tek_taraf', label: 'Tek Taraf Baskılı', desc: 'Ön yüz kurumsal logo baskısı dahil', prices: { 100: 36.00, 250: 31.50, 500: 29.25, 1000: 28.15 } },
+            { id: 'cift_taraf', label: 'Çift Taraf Baskılı', desc: 'Ön ve arka yüz baskı dahil', prices: { 100: 42.00, 250: 37.50, 500: 33.00, 1000: 30.75 } }
+          ]
+        }
+      ],
+      pads: [
+        {
+          id: 'blk2_a5',
+          category: 'pads',
+          name: 'A5 Üstten Tutkallı Bloknot (BLK 2)',
+          subnote: '100 adetlik özel üretim · Sabit paket',
+          listPrice: null,
+          decimals: 0,
+          fixedQty: 100,
+          specs: ['14 × 20 cm (A5)', '50 Yaprak · 80 gr 1. Hamur', '1 Renk İç Baskı Dahil', 'Sert Mukavva Altlık', 'Sipariş: 100 Adet'],
+          images: [{ src: 'assets/bloknot-a5-tutkalli.jpg', alt: 'A5 Üstten Tutkallı Bloknot BLK 2', caption: '14×20 cm A5 üstten tutkallı bloknot' }],
+          prices: { 100: 96 }
+        },
+        {
+          id: 'blk7019_kup',
+          category: 'pads',
+          name: "Küp Bloknot 200'lük (BLK 7019)",
+          subnote: '100 adetlik özel üretim · Sabit paket',
+          listPrice: null,
+          decimals: 0,
+          fixedQty: 100,
+          specs: ['200 Yaprak', '80 gr 1. Hamur Kağıt', 'Masaüstü Küp Bloknot', '4 Yüz Baskı', 'Sipariş: 100 Adet'],
+          images: [{ src: 'assets/bloknot-kup-200.jpg', alt: 'Küp Bloknot 200lük BLK 7019', caption: '200 yapraklı masaüstü küp bloknot' }],
+          prices: { 100: 110 }
+        }
+      ],
+      calendars: [
+        {
+          id: 'takvim_30x60',
+          category: 'calendars',
+          name: '30×60 cm Tek Kat Saten Duvar Takvimi',
+          subnote: 'Minimum 100 adet · 500 adet ve üzeri avantajlı fiyat',
+          listPrice: null,
+          decimals: 0,
+          tierStrategy: 'calendar',
+          specs: ['Ölçü: 30 × 60 cm', 'Tek Kat Saten Kumaş', 'Üst & Alt Çıtalı Askılı', 'Kurumsal Logo Baskılı', 'Min. Sipariş: 100 Adet'],
+          images: [
+            { src: 'assets/takvim-30x60-1.jpg', alt: '30x60 cm Tek Kat Saten Takvim tam görünüm', caption: '30×60 cm tek kat saten takvim genel görünüm (temsili baskı örneği)' },
+            { src: 'assets/takvim-30x60-2.jpg', alt: '30x60 cm Tek Kat Saten Takvim kumaş ve baskı detayı', caption: 'Tek kat saten kumaş ve canlı baskı detayı' }
+          ],
+          prices: { 100: 90, 250: 90, 500: 84, 1000: 84 }
+        }
+      ],
       bags: [
         {
           id: 'ham_bez_canta',
@@ -1649,7 +1864,14 @@
       ]
     };
 
-    const ALL_PRODUCTS = [...CATALOG.notebooks, ...CATALOG.pens, ...CATALOG.bags];
+    const ALL_PRODUCTS = [
+      ...CATALOG.notebooks,
+      ...CATALOG.pens,
+      ...CATALOG.lighters,
+      ...CATALOG.pads,
+      ...CATALOG.calendars,
+      ...CATALOG.bags
+    ];
 
     const state = {
       globalSyncQty: 100,
@@ -1658,7 +1880,7 @@
 
     ALL_PRODUCTS.forEach(p => {
       state.items[p.id] = {
-        qty: 100,
+        qty: p.fixedQty || 100,
         color: p.colors ? p.colors[0].id : null,
         printMode: p.printModes ? p.printModes[0].id : null,
         imgIndex: 0,
@@ -1666,18 +1888,28 @@
       };
     });
 
-    function resolveTierKey(qty) {
+    function resolveTierKey(qty, product) {
+      if (product && product.fixedQty) return product.fixedQty;
       const n = Math.max(100, Number(qty) || 100);
+      if (product && product.tierStrategy === 'calendar') {
+        if (n < 500) return n <= 100 ? 100 : 250;
+        return n >= 1000 ? 1000 : 500;
+      }
       if (n <= 100) return 100;
       if (n <= 250) return 250;
       if (n <= 500) return 500;
       return 1000;
     }
 
-    function resolveBandText(qty) {
-      const key = resolveTierKey(qty);
+    function resolveBandText(qty, product) {
+      if (product && product.fixedQty) return `${product.fixedQty} adet sabit paket`;
+      const n = Math.max(100, Number(qty) || 100);
+      if (product && product.tierStrategy === 'calendar') {
+        return n < 500 ? '100–499 adet kademesi' : '500+ adet kademesi';
+      }
+      const key = resolveTierKey(qty, product);
       const found = TIERS.find(t => t.qty === key);
-      return found ? found.band : '100 adet';
+      return found ? `${found.band} kademesi aktif` : '100 adet kademesi aktif';
     }
 
     function getPriceTable(product, itemState) {
@@ -1690,7 +1922,7 @@
 
     function getUnitPrice(product, itemState) {
       const table = getPriceTable(product, itemState);
-      return table[resolveTierKey(itemState.qty)];
+      return table[resolveTierKey(itemState.qty, product)];
     }
 
     function fmtPrice(val, forceDecimals) {
@@ -1709,12 +1941,14 @@
     function syncAllQty(q) {
       state.globalSyncQty = q;
       ALL_PRODUCTS.forEach(p => {
-        state.items[p.id].qty = q;
+        state.items[p.id].qty = p.fixedQty || q;
       });
       render();
     }
 
     function setProductQty(id, q) {
+      const product = ALL_PRODUCTS.find(p => p.id === id);
+      if (product && product.fixedQty) return;
       const parsed = Math.max(100, Math.floor(Number(q) || 100));
       state.items[id].qty = parsed;
       state.globalSyncQty = null;
@@ -1785,7 +2019,7 @@
     function renderProductRow(product) {
       const st = state.items[product.id];
       const priceTable = getPriceTable(product, st);
-      const activeTier = resolveTierKey(st.qty);
+      const activeTier = resolveTierKey(st.qty, product);
       const unitPrice = priceTable[activeTier];
       const lineTotal = unitPrice * st.qty;
       const decimals = product.decimals || 0;
@@ -1858,11 +2092,22 @@
         </div>
       ` : '';
 
-      const tierControlsHtml = `
+      const tierControlsHtml = product.fixedQty ? `
+        <div class="control-group">
+          <div class="control-label">
+            <span>Sipariş Adedi</span>
+            <span class="control-hint">${resolveBandText(st.qty, product)}</span>
+          </div>
+          <div class="fixed-qty-box tabular">
+            <span>${fmtInt(product.fixedQty)} Adet</span>
+            <span>${fmtPrice(unitPrice, decimals)} / adet</span>
+          </div>
+        </div>
+      ` : `
         <div class="control-group">
           <div class="control-label">
             <span>Adet Kademesi</span>
-            <span class="control-hint">${resolveBandText(st.qty)} kademesi aktif</span>
+            <span class="control-hint">${resolveBandText(st.qty, product)}</span>
           </div>
           <div class="tier-grid" role="group" aria-label="${escapeAttr(product.name)} adet kademesi">
             ${TIERS.map(t => {
@@ -1988,10 +2233,12 @@
       }
 
       const grandTotal = selectedRows.reduce((acc, r) => acc + r.total, 0);
+      const grandExclKdv = grandTotal / 1.20;
+      const kdvAmount = grandTotal - grandExclKdv;
       const totalPieces = selectedRows.reduce((acc, r) => acc + r.qty, 0);
 
       badgeEl.textContent = `${selectedRows.length} kalem · ${fmtInt(totalPieces)} parça · Baskı ve %20 KDV dahil`;
-      floatingText.innerHTML = `<strong>${selectedRows.length} ürün</strong> seçildi · Genel Toplam: <strong>${fmtPrice(grandTotal, 0)}</strong>`;
+      floatingText.innerHTML = `<strong>${selectedRows.length} ürün</strong> · KDV Hariç: <strong>${fmtPrice(grandExclKdv, 2)}</strong> · KDV Dahil: <strong>${fmtPrice(grandTotal, 0)}</strong>`;
       floatingBar.classList.add('visible');
 
       bodyEl.innerHTML = `
@@ -2003,7 +2250,7 @@
                 <th>Seçim Detayı</th>
                 <th class="num">Adet</th>
                 <th class="num">Birim Fiyat</th>
-                <th class="num">Toplam</th>
+                <th class="num">Toplam (KDV Dahil)</th>
                 <th class="num no-print">İşlem</th>
               </tr>
             </thead>
@@ -2025,9 +2272,19 @@
         </div>
 
         <div class="summary-footer">
-          <div>
-            <div class="grand-total-label">Genel Toplam (Baskı ve %20 KDV Dahil)</div>
-            <div class="grand-total-value tabular">${fmtPrice(grandTotal, 0)}</div>
+          <div class="summary-totals-stack">
+            <div class="summary-subrow">
+              <span>Ara Toplam (KDV Hariç):</span>
+              <strong class="tabular">${fmtPrice(grandExclKdv, 2)}</strong>
+            </div>
+            <div class="summary-subrow">
+              <span>KDV (%20):</span>
+              <strong class="tabular">${fmtPrice(kdvAmount, 2)}</strong>
+            </div>
+            <div class="summary-grand-row">
+              <div class="grand-total-label">Genel Toplam (Baskı ve %20 KDV Dahil)</div>
+              <div class="grand-total-value tabular">${fmtPrice(grandTotal, 0)}</div>
+            </div>
           </div>
           <div class="summary-actions no-print">
             <button type="button" class="btn-outline" onclick="window.print()">
@@ -2042,7 +2299,7 @@
         </div>
       `;
 
-      window._selectedQuote = { rows: selectedRows, grandTotal };
+      window._selectedQuote = { rows: selectedRows, grandExclKdv, kdvAmount, grandTotal };
     }
 
     function copySelectedQuote() {
@@ -2050,12 +2307,14 @@
       if (!data || !data.rows || data.rows.length === 0) return;
 
       const lines = [
-        'SOBRAN BAĞLARI — KURUMSAL PROMOSYON TEKLİF ÖZETİ',
+        'BASKI USTAM — MÜŞTERİYE ÖZEL PROMOSYON ÜRÜN TEKLİFİ',
         '--------------------------------------------------',
         ...data.rows.map(r =>
           `• ${r.product.name} (${r.detail}) — ${fmtInt(r.qty)} Adet × ${fmtPrice(r.unit, r.product.decimals || 0)} = ${fmtPrice(r.total, r.product.decimals || 0)}`
         ),
         '--------------------------------------------------',
+        `ARA TOPLAM (KDV Hariç): ${fmtPrice(data.grandExclKdv, 2)}`,
+        `KDV (%20): ${fmtPrice(data.kdvAmount, 2)}`,
         `GENEL TOPLAM (Baskı ve %20 KDV Dahil): ${fmtPrice(data.grandTotal, 0)}`
       ];
 
@@ -2094,6 +2353,9 @@
 
       document.getElementById('notebooksContainer').innerHTML = CATALOG.notebooks.map(renderProductRow).join('');
       document.getElementById('pensContainer').innerHTML = CATALOG.pens.map(renderProductRow).join('');
+      document.getElementById('lightersContainer').innerHTML = CATALOG.lighters.map(renderProductRow).join('');
+      document.getElementById('padsContainer').innerHTML = CATALOG.pads.map(renderProductRow).join('');
+      document.getElementById('calendarContainer').innerHTML = CATALOG.calendars.map(renderProductRow).join('');
       document.getElementById('bagContainer').innerHTML = CATALOG.bags.map(renderProductRow).join('');
 
       renderSummary();
